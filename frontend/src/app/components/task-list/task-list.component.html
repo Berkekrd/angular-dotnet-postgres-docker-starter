@@ -1,0 +1,52 @@
+<div class="page">
+  <app-task-form (taskCreated)="onTaskCreated($event)" />
+
+  <section class="tasks-section">
+    <h2 class="section-title">
+      Tasks
+      <span class="badge">{{ tasks.length }}</span>
+    </h2>
+
+    @if (loading) {
+      <div class="loading">Loading tasks…</div>
+    }
+
+    @if (error) {
+      <div class="alert-error">{{ error }}</div>
+    }
+
+    @if (!loading && tasks.length === 0 && !error) {
+      <div class="empty-state">No tasks yet. Add your first task above!</div>
+    }
+
+    <ul class="task-list">
+      @for (task of tasks; track task.id) {
+        <li class="task-item" [class.completed]="task.isCompleted">
+          <label class="task-check">
+            <input
+              type="checkbox"
+              [checked]="task.isCompleted"
+              (change)="toggleComplete(task)"
+            />
+            <span class="task-title">{{ task.title }}</span>
+          </label>
+
+          @if (task.description) {
+            <p class="task-description">{{ task.description }}</p>
+          }
+
+          <span class="task-date">{{ task.createdAt | date: 'MMM d, y, h:mm a' }}</span>
+
+          <button
+            class="btn-delete"
+            (click)="deleteTask(task.id)"
+            title="Delete task"
+            aria-label="Delete task"
+          >
+            ✕
+          </button>
+        </li>
+      }
+    </ul>
+  </section>
+</div>

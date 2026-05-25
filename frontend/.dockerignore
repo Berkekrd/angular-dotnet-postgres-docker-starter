@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.angular/
+
+# macOS metadata
+._*
+.DS_Store
+.AppleDouble
