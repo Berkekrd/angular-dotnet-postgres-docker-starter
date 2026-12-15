@@ -10,6 +10,7 @@
   <a href="README.de.md"><img src="https://img.shields.io/badge/🇩🇪-Deutsch-f59e0b?style=for-the-badge" alt="Deutsch"/></a>
 </p>
 
+[![CI](https://github.com/Berkekrd/angular-dotnet-postgres-docker-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/Berkekrd/angular-dotnet-postgres-docker-starter/actions/workflows/ci.yml)
 ![Angular](https://img.shields.io/badge/Angular-21-dd0031?style=flat-square&logo=angular)
 ![.NET](https://img.shields.io/badge/.NET-10-512bd4?style=flat-square&logo=dotnet)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-336791?style=flat-square&logo=postgresql)
@@ -96,7 +97,7 @@ Browser
 ### 1. Klonen
 
 ```bash
-git clone https://github.com/your-username/angular-dotnet-postgres-docker-starter.git
+git clone https://github.com/Berkekrd/angular-dotnet-postgres-docker-starter.git
 cd angular-dotnet-postgres-docker-starter
 ```
 
@@ -205,7 +206,6 @@ npm start
 
 - JWT-Authentifizierung und rollenbasierte Autorisierung
 - Unit- und Integrationstests (xUnit + Jasmine)
-- GitHub Actions CI/CD-Pipeline
 - Paginierung und Filterung für GET /api/tasks
 - Multi-Umgebungs-Deployment (Azure, AWS, Railway)
 - Angular Material oder Tailwind CSS UI-Upgrade

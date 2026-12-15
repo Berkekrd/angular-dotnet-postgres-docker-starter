@@ -26,8 +26,8 @@ builder.Services.AddCors(options =>
 
 var app = builder.Build();
 
-// Veritabanı ve tabloları modelden otomatik oluştur (yoksa).
-// Yeni migration eklemek için: dotnet ef migrations add <Ad>
+// Ensure database and tables exist on startup.
+// To add EF Core migrations instead: dotnet ef migrations add <Name>
 using (var scope = app.Services.CreateScope())
 {
     var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();

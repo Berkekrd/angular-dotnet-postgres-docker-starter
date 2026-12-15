@@ -10,6 +10,7 @@
   <a href="README.de.md"><img src="https://img.shields.io/badge/🇩🇪-Deutsch-f59e0b?style=for-the-badge" alt="Deutsch"/></a>
 </p>
 
+[![CI](https://github.com/Berkekrd/angular-dotnet-postgres-docker-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/Berkekrd/angular-dotnet-postgres-docker-starter/actions/workflows/ci.yml)
 ![Angular](https://img.shields.io/badge/Angular-21-dd0031?style=flat-square&logo=angular)
 ![.NET](https://img.shields.io/badge/.NET-10-512bd4?style=flat-square&logo=dotnet)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-336791?style=flat-square&logo=postgresql)
@@ -96,7 +97,7 @@ Tarayıcı
 ### 1. Klonla
 
 ```bash
-git clone https://github.com/your-username/angular-dotnet-postgres-docker-starter.git
+git clone https://github.com/Berkekrd/angular-dotnet-postgres-docker-starter.git
 cd angular-dotnet-postgres-docker-starter
 ```
 
@@ -205,7 +206,6 @@ npm start
 
 - JWT Kimlik Doğrulama ve Rol Tabanlı Yetkilendirme
 - Birim ve Entegrasyon Testleri (xUnit + Jasmine)
-- GitHub Actions CI/CD pipeline
 - GET /api/tasks için sayfalama ve filtreleme
 - Çoklu ortam dağıtımı (Azure, AWS, Railway)
 - Angular Material veya Tailwind CSS arayüz yükseltmesi
